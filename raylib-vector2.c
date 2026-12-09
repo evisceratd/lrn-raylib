@@ -23,7 +23,7 @@ InitWindow();
 while(!WindowShouldClose){
   if(IsKeyDown(KEY_RIGHT)) player.x += 5.0;
 BeginDrawing();
-	
+    DrawText("What is going on here boy?", screen_x/2, 5 /*Vertical Position*/, 20, RED);
 EndDrawing();
 
  }
