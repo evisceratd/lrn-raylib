@@ -28,7 +28,7 @@ while(!WindowShouldClose()){
 
 	ClearBackground(GRAY);
 
- DrawText("You can move the Ball", ScreenWidth/2.95, 5 /* Vertical Position */, 24 , BLACK);
+ DrawText("You can move the Ball", ScreenWidth/2.95, 5 /* Vertical Position */, 24 /* Font size */, BLACK);
  DrawCircle(player_pos_x , player_pos_y , player_radius, BEIGE);
 
 
