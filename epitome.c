@@ -11,13 +11,13 @@ const int ScreenHeight = 360;
  	float player_radius = 16.0;
 	float player_speed;
 	float player_speed_normal = 10.0;
-	float player_speed_run = 18.5;
+	float player_speed_fast = 18.5;
 	
 
   InitWindow(ScreenWidth, ScreenHeight, "le monte");
 while(!WindowShouldClose()){
 
-	if(IsKeyDown(KEY_LEFT_SHIFT)) player_speed = player_speed_run; 
+	if(IsKeyDown(KEY_LEFT_SHIFT)) player_speed = player_speed_fast; 
 		else player_speed = player_speed_normal;
 	
   if(IsKeyDown(KEY_RIGHT)) player_pos_x += player_speed;
