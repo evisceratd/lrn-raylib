@@ -39,7 +39,7 @@ while(!WindowShouldClose()){
  if( player_speed == player_speed_normal ){ 
  DrawText("Speed: Normal ", 5 , 5  /* Vertical Position */, 20 /* Font size */, BLACK);
  	}else{
- DrawText("Speed: Run ", 5 , 5 /* Vertical Position */, 20 /* Font size */, BLACK);
+ DrawText("Speed: Fast ", 5 , 5 /* Vertical Position */, 20 /* Font size */, BLACK);
    }
  
  DrawCircle(player_pos_x , player_pos_y , player_radius, BEIGE);
